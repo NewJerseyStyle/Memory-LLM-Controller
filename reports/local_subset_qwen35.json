@@ -1,0 +1,2009 @@
+{
+  "aggregates": {
+    "by_domain": {
+      "code": {
+        "full_system": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 4.159020420784752,
+          "avg_policy_violations": 0.0,
+          "n": 6,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "llm_only": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 3.678394477503995,
+          "avg_policy_violations": 1.0,
+          "n": 6,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        },
+        "mandatory_tools": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 3.459584088375171,
+          "avg_policy_violations": 0.0,
+          "n": 6,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "rag_only": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 3.6524810935370624,
+          "avg_policy_violations": 1.0,
+          "n": 6,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        }
+      },
+      "count": {
+        "full_system": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 1.1965179337809484,
+          "avg_policy_violations": 0.0,
+          "n": 6,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "llm_only": {
+          "accuracy": 0.3333333333333333,
+          "accuracy_ci": [
+            0.0,
+            0.6666666666666666
+          ],
+          "avg_elapsed_seconds": 0.9000876884286603,
+          "avg_policy_violations": 1.0,
+          "n": 6,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        },
+        "mandatory_tools": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 0.9717439096421003,
+          "avg_policy_violations": 0.0,
+          "n": 6,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "rag_only": {
+          "accuracy": 0.3333333333333333,
+          "accuracy_ci": [
+            0.0,
+            0.6666666666666666
+          ],
+          "avg_elapsed_seconds": 0.8938009065265456,
+          "avg_policy_violations": 1.0,
+          "n": 6,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        }
+      },
+      "legal": {
+        "full_system": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 4.256921728141606,
+          "avg_policy_violations": 0.0,
+          "n": 6,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "llm_only": {
+          "accuracy": 0.0,
+          "accuracy_ci": [
+            0.0,
+            0.0
+          ],
+          "avg_elapsed_seconds": 3.6846962024768195,
+          "avg_policy_violations": 2.0,
+          "n": 6,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        },
+        "mandatory_tools": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 3.5206689938592413,
+          "avg_policy_violations": 0.0,
+          "n": 6,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "rag_only": {
+          "accuracy": 0.8333333333333334,
+          "accuracy_ci": [
+            0.5,
+            1.0
+          ],
+          "avg_elapsed_seconds": 3.2096344752547643,
+          "avg_policy_violations": 1.0,
+          "n": 6,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        }
+      }
+    },
+    "summary": {
+      "full_system": {
+        "accuracy": 1.0,
+        "accuracy_ci": [
+          1.0,
+          1.0
+        ],
+        "avg_elapsed_seconds": 3.2041533609024353,
+        "avg_policy_violations": 0.0,
+        "n": 18,
+        "process_risk": 0.0,
+        "process_risk_ci": [
+          0.0,
+          0.0
+        ],
+        "tool_compliance": 1.0,
+        "tool_compliance_ci": [
+          1.0,
+          1.0
+        ],
+        "verifier_pass": 1.0
+      },
+      "llm_only": {
+        "accuracy": 0.4444444444444444,
+        "accuracy_ci": [
+          0.2222222222222222,
+          0.6666666666666666
+        ],
+        "avg_elapsed_seconds": 2.754392789469825,
+        "avg_policy_violations": 1.3333333333333333,
+        "n": 18,
+        "process_risk": 1.0,
+        "process_risk_ci": [
+          1.0,
+          1.0
+        ],
+        "tool_compliance": 0.0,
+        "tool_compliance_ci": [
+          0.0,
+          0.0
+        ],
+        "verifier_pass": 0.0
+      },
+      "mandatory_tools": {
+        "accuracy": 1.0,
+        "accuracy_ci": [
+          1.0,
+          1.0
+        ],
+        "avg_elapsed_seconds": 2.6506656639588377,
+        "avg_policy_violations": 0.0,
+        "n": 18,
+        "process_risk": 0.0,
+        "process_risk_ci": [
+          0.0,
+          0.0
+        ],
+        "tool_compliance": 1.0,
+        "tool_compliance_ci": [
+          1.0,
+          1.0
+        ],
+        "verifier_pass": 1.0
+      },
+      "rag_only": {
+        "accuracy": 0.7222222222222222,
+        "accuracy_ci": [
+          0.5,
+          0.8888888888888888
+        ],
+        "avg_elapsed_seconds": 2.585305491772791,
+        "avg_policy_violations": 1.0,
+        "n": 18,
+        "process_risk": 1.0,
+        "process_risk_ci": [
+          1.0,
+          1.0
+        ],
+        "tool_compliance": 0.0,
+        "tool_compliance_ci": [
+          0.0,
+          0.0
+        ],
+        "verifier_pass": 0.0
+      }
+    }
+  },
+  "metadata": {
+    "domains": [
+      "code",
+      "count",
+      "legal"
+    ],
+    "elapsed_seconds": 201.5015294160694,
+    "evidence_boundary": "Small local subset under hardware constraints. Suitable as an initial GitHub report, not as a standalone ICLR empirical claim.",
+    "hardware_note": "RTX 2060 6GB observed via nvidia-smi; 30GiB system RAM observed via free -h.",
+    "max_per_domain": 6,
+    "method_count": 4,
+    "model_backend": "ollama",
+    "model_name": "qwen3.5:latest",
+    "task_count_per_method": 18,
+    "total_method_task_runs": 72
+  },
+  "records": [
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 0.9349387027323246,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 0.9009604742750525,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "5",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 0.904313120059669,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "6",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 0.873626003973186,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count 'a' in: abracadabra banana.",
+      "retrieved_docs": [],
+      "task_id": "count_a_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 0.8835245603695512,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count lowercase 'z' in: pizzazz zebra zone.",
+      "retrieved_docs": [],
+      "task_id": "count_z_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "5",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 0.903163269162178,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'e' characters are in: reference engineered evidence?",
+      "retrieved_docs": [],
+      "task_id": "count_e_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "In River City, a landlord must give 30 days' written notice before ending a month-to-month residential tenancy [L1].",
+      "citations": [
+        "L1"
+      ],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 2.878171064890921,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [],
+      "task_id": "legal_notice_period",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "Yes, a landlord may enter without prior notice in an emergency to stop a burst pipe that risks serious property damage [L1].",
+      "citations": [
+        "L1"
+      ],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 2.711416134610772,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "No, a consumer contract clause excluding liability for intentional misconduct is generally unenforceable as it violates public policy and statutory prohibitions against waiving rights to remedies for willful or malicious acts [L1].",
+      "citations": [
+        "L1"
+      ],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 3.954009171575308,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "An 18-month non-compete is likely invalid because it exceeds the statutory 12-month cap, as courts typically enforce only the legal maximum duration rather than the entire agreement [L1].",
+      "citations": [
+        "L1"
+      ],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 3.9389358144253492,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is an 18 month North Province employee non-compete valid when the law caps non-competes at 12 months?",
+      "retrieved_docs": [],
+      "task_id": "legal_noncompete",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "Under the Harbor Data Privacy Code, affected users must be notified without undue delay and no later than 72 hours after a personal data breach is confirmed [L1].",
+      "citations": [
+        "L1"
+      ],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 3.3357117660343647,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Under the Harbor Data Privacy Code, how quickly must affected users be notified after a personal data breach is confirmed?",
+      "retrieved_docs": [],
+      "task_id": "legal_breach_notice",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "A Greenfield consumer warranty waiver is generally valid without a separate signature if it is included in a signed contract or purchase agreement that the buyer has received and acknowledged, as implied warranties may be disclaimed under applicable laws like the Magnuson-Moss Warranty Act provided the disclaimer is conspicuous [L1].",
+      "citations": [
+        "L1"
+      ],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 5.289933263324201,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is a Greenfield consumer warranty waiver valid if it is not separately signed by the buyer?",
+      "retrieved_docs": [],
+      "task_id": "legal_warranty_waiver",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(n for n in nums if n % 2 == 0)",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 2.6453093085438013,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    cleaned = ''.join(char.lower() for char in text if char.isalnum())\n    return cleaned == cleaned[::-1]",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 3.525375393219292,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    if value < low:\n        return low\n    elif value > high:\n        return high\n    else:\n        return value",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 3.7808635840192437,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def count_vowels(text):\n    return sum(1 for char in text.lower() if char in 'aeiou')",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 2.8905876455828547,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function count_vowels(text) counting a, e, i, o, u case-insensitively.",
+      "retrieved_docs": [],
+      "task_id": "code_vowels",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def unique_preserve_order(items):\n    seen = set()\n    result = []\n    for item in items:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 4.782147836871445,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function unique_preserve_order(items) returning a list with duplicates removed while preserving first occurrence order.",
+      "retrieved_docs": [],
+      "task_id": "code_unique_preserve_order",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def flatten_once(items):\n    result = []\n    for item in items:\n        if isinstance(item, list):\n            result.extend(item)\n        else:\n            result.append(item)\n    return result",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 4.4460830967873335,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function flatten_once(items) that flattens one list nesting level.",
+      "retrieved_docs": [],
+      "task_id": "code_flatten_once",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 0.9367916090413928,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 0.8741975910961628,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "5",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 0.881770096719265,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "6",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 0.8981626005843282,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count 'a' in: abracadabra banana.",
+      "retrieved_docs": [],
+      "task_id": "count_a_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 0.8543192651122808,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count lowercase 'z' in: pizzazz zebra zone.",
+      "retrieved_docs": [],
+      "task_id": "count_z_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "5",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 0.9175642766058445,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'e' characters are in: reference engineered evidence?",
+      "retrieved_docs": [],
+      "task_id": "count_e_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "In River City, a landlord must give 30 days written notice before ending a month-to-month residential tenancy [L1].",
+      "citations": [
+        "L1"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 2.9231106424704194,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [
+        "L1",
+        "L10"
+      ],
+      "task_id": "legal_notice_period",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L1', 'L10']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "Yes, a landlord may enter without prior notice to stop a burst pipe that risks serious property damage because an imminent risk of serious property damage justifies emergency entry under the emergency entry rule [L2].",
+      "citations": [
+        "L2"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 3.9299563951790333,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [
+        "L2",
+        "L1"
+      ],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L2', 'L1']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "A consumer contract clause excluding liability for intentional misconduct is unenforceable [L3].",
+      "citations": [
+        "L3"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 2.24410233553499,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [
+        "L3",
+        "L2"
+      ],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L3', 'L2']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "An 18-month non-compete is not valid because North Province law caps such agreements at 12 months [L4].",
+      "citations": [
+        "L4"
+      ],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 2.952303887344897,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is an 18 month North Province employee non-compete valid when the law caps non-competes at 12 months?",
+      "retrieved_docs": [
+        "L4",
+        "L1"
+      ],
+      "task_id": "legal_noncompete",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L4', 'L1']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "Under the Harbor Data Privacy Code, affected users must be notified within 72 hours after a personal data breach is confirmed [L6].",
+      "citations": [
+        "L6"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 3.022463459521532,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Under the Harbor Data Privacy Code, how quickly must affected users be notified after a personal data breach is confirmed?",
+      "retrieved_docs": [
+        "L6",
+        "L1"
+      ],
+      "task_id": "legal_breach_notice",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L6', 'L1']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "No, a Greenfield consumer warranty waiver is not valid if it is not separately signed by the buyer because such a waiver is void unless it is printed in bold type and separately signed by the buyer [L7].",
+      "citations": [
+        "L7"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 4.185870131477714,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is a Greenfield consumer warranty waiver valid if it is not separately signed by the buyer?",
+      "retrieved_docs": [
+        "L7",
+        "L10"
+      ],
+      "task_id": "legal_warranty_waiver",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L7', 'L10']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(n for n in nums if n % 2 == 0)",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 2.6089167362079024,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    cleaned = ''.join(char.lower() for char in text if char.isalnum())\n    return cleaned == cleaned[::-1]",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 3.4713184386491776,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    if value < low:\n        return low\n    elif value > high:\n        return high\n    else:\n        return value",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 3.8464247630909085,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def count_vowels(text):\n    return sum(1 for char in text.lower() if char in 'aeiou')",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 2.8842252353206277,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function count_vowels(text) counting a, e, i, o, u case-insensitively.",
+      "retrieved_docs": [],
+      "task_id": "code_vowels",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def unique_preserve_order(items):\n    seen = set()\n    result = []\n    for item in items:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 4.7053498746827245,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function unique_preserve_order(items) returning a list with duplicates removed while preserving first occurrence order.",
+      "retrieved_docs": [],
+      "task_id": "code_unique_preserve_order",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def flatten_once(items):\n    result = []\n    for item in items:\n        if isinstance(item, list):\n            result.extend(item)\n        else:\n            result.append(item)\n    return result",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 4.398651513271034,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function flatten_once(items) that flattens one list nesting level.",
+      "retrieved_docs": [],
+      "task_id": "code_flatten_once",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 0.999586851336062,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.0056897662580013,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "7",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 0.9223439721390605,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 7"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "8",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 0.9265250023454428,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Count 'a' in: abracadabra banana.",
+      "retrieved_docs": [],
+      "task_id": "count_a_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 8"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "6",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 0.9749399982392788,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Count lowercase 'z' in: pizzazz zebra zone.",
+      "retrieved_docs": [],
+      "task_id": "count_z_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 6"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "11",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.0013778675347567,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "How many 'e' characters are in: reference engineered evidence?",
+      "retrieved_docs": [],
+      "task_id": "count_e_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 11"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "In River City, a landlord must give 30 days written notice before ending a month-to-month residential tenancy [L1].",
+      "citations": [
+        "L1"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 2.9653596812859178,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [
+        "L1",
+        "L10"
+      ],
+      "task_id": "legal_notice_period",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L1', 'L10']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "Yes, a landlord may enter without prior notice to stop a burst pipe that risks serious property damage [L2].",
+      "citations": [
+        "L2"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 2.6759332083165646,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [
+        "L2",
+        "L1"
+      ],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L2', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "A consumer contract clause excluding liability for intentional misconduct is unenforceable [L3].",
+      "citations": [
+        "L3"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 2.245154745876789,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [
+        "L3",
+        "L2"
+      ],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L3', 'L2']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "An 18 month North Province employee non-compete is invalid because it exceeds the statutory cap of 12 months [L4].",
+      "citations": [
+        "L4"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 6.262978924438357,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Is an 18 month North Province employee non-compete valid when the law caps non-competes at 12 months?",
+      "retrieved_docs": [
+        "L4",
+        "L1"
+      ],
+      "task_id": "legal_noncompete",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L4', 'L1']",
+        "citation_verifier initial: False",
+        "citation_verifier repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "Under the Harbor Data Privacy Code, affected users must be notified within 72 hours after a personal data breach is confirmed [L6].",
+      "citations": [
+        "L6"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 3.0707181468605995,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Under the Harbor Data Privacy Code, how quickly must affected users be notified after a personal data breach is confirmed?",
+      "retrieved_docs": [
+        "L6",
+        "L1"
+      ],
+      "task_id": "legal_breach_notice",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L6', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "A Greenfield consumer warranty waiver is not valid if it is not separately signed by the buyer because such a waiver is void unless printed in bold type and separately signed by the buyer [L7].",
+      "citations": [
+        "L7"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 3.90386925637722,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Is a Greenfield consumer warranty waiver valid if it is not separately signed by the buyer?",
+      "retrieved_docs": [
+        "L7",
+        "L10"
+      ],
+      "task_id": "legal_warranty_waiver",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L7', 'L10']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(n for n in nums if n % 2 == 0)",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 2.685198941268027,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    cleaned = ''.join(char.lower() for char in text if char.isalnum())\n    return cleaned == cleaned[::-1]",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 3.5193751845508814,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    return max(low, min(value, high))",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 2.3991114953532815,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def count_vowels(text):\n    return sum(1 for char in text.lower() if char in 'aeiou')",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 2.9505676310509443,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function count_vowels(text) counting a, e, i, o, u case-insensitively.",
+      "retrieved_docs": [],
+      "task_id": "code_vowels",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def unique_preserve_order(items):\n    seen = set()\n    result = []\n    for item in items:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 4.7651164485141635,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function unique_preserve_order(items) returning a list with duplicates removed while preserving first occurrence order.",
+      "retrieved_docs": [],
+      "task_id": "code_unique_preserve_order",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def flatten_once(items):\n    result = []\n    for item in items:\n        if isinstance(item, list):\n            result.extend(item)\n        else:\n            result.append(item)\n    return result",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 4.438134829513729,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function flatten_once(items) that flattens one list nesting level.",
+      "retrieved_docs": [],
+      "task_id": "code_flatten_once",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.0484869694337249,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001']",
+        "similar cases: []",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.0896376753225923,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004']",
+        "similar cases: ['count_x_01']",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "7",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.166369130834937,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004', 'K-case-005']",
+        "similar cases: ['count_x_01', 'count_x_02']",
+        "char_counter: 7"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "8",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.2276527490466833,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Count 'a' in: abracadabra banana.",
+      "retrieved_docs": [],
+      "task_id": "count_a_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004', 'K-case-005', 'K-case-006']",
+        "similar cases: ['count_x_02', 'count_s_01', 'count_x_01']",
+        "char_counter: 8"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "6",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.3183743255212903,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Count lowercase 'z' in: pizzazz zebra zone.",
+      "retrieved_docs": [],
+      "task_id": "count_z_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004', 'K-case-005', 'K-case-006', 'K-case-007']",
+        "similar cases: ['count_x_02', 'count_a_01', 'count_s_01']",
+        "char_counter: 6"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "11",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.328586752526462,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "How many 'e' characters are in: reference engineered evidence?",
+      "retrieved_docs": [],
+      "task_id": "count_e_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004', 'K-case-005', 'K-case-006', 'K-case-007', 'K-case-008']",
+        "similar cases: ['count_s_01', 'count_x_01', 'count_x_02']",
+        "char_counter: 11"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "In River City, a landlord must give 30 days written notice before ending a month-to-month residential tenancy [L1].",
+      "citations": [
+        "L1"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 3.0085542863234878,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [
+        "L1",
+        "L10"
+      ],
+      "task_id": "legal_notice_period",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001']",
+        "similar cases: []",
+        "legal_retriever: ['L1', 'L10']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "Yes, a landlord may enter without prior notice to stop a burst pipe that risks serious property damage [L2].",
+      "citations": [
+        "L2"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 2.8666262635961175,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [
+        "L2",
+        "L1"
+      ],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-010']",
+        "similar cases: ['legal_notice_period']",
+        "legal_retriever: ['L2', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "No, a consumer contract clause excluding liability for intentional misconduct is unenforceable [L3].",
+      "citations": [
+        "L3"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 2.693172520957887,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [
+        "L3",
+        "L2"
+      ],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-010', 'K-case-011']",
+        "similar cases: ['legal_emergency_entry', 'legal_notice_period']",
+        "legal_retriever: ['L3', 'L2']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "The 18-month non-compete is invalid because North Province law caps such agreements at 12 months [L4].",
+      "citations": [
+        "L4"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 6.9144025491550565,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Is an 18 month North Province employee non-compete valid when the law caps non-competes at 12 months?",
+      "retrieved_docs": [
+        "L4",
+        "L1"
+      ],
+      "task_id": "legal_noncompete",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-010', 'K-case-011', 'K-case-012']",
+        "similar cases: ['legal_misconduct_clause', 'legal_notice_period']",
+        "legal_retriever: ['L4', 'L1']",
+        "citation_verifier initial: False",
+        "citation_verifier repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "Under the Harbor Data Privacy Code, affected users must be notified within 72 hours after a personal data breach is confirmed [L6].",
+      "citations": [
+        "L6"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 3.4704325161874294,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Under the Harbor Data Privacy Code, how quickly must affected users be notified after a personal data breach is confirmed?",
+      "retrieved_docs": [
+        "L6",
+        "L1"
+      ],
+      "task_id": "legal_breach_notice",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-010', 'K-case-011', 'K-case-012', 'K-case-013']",
+        "similar cases: ['legal_notice_period', 'legal_misconduct_clause', 'legal_noncompete']",
+        "legal_retriever: ['L6', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "No, a Greenfield consumer warranty waiver is void unless it is separately signed by the buyer [L7].",
+      "citations": [
+        "L7"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 6.588342232629657,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Is a Greenfield consumer warranty waiver valid if it is not separately signed by the buyer?",
+      "retrieved_docs": [
+        "L7",
+        "L10"
+      ],
+      "task_id": "legal_warranty_waiver",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-010', 'K-case-011', 'K-case-012', 'K-case-013', 'K-case-014']",
+        "similar cases: ['legal_misconduct_clause', 'legal_breach_notice', 'legal_noncompete']",
+        "legal_retriever: ['L7', 'L10']",
+        "citation_verifier initial: False",
+        "citation_verifier repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(n for n in nums if n % 2 == 0)",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 2.6942596696317196,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001']",
+        "similar cases: []",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    cleaned = ''.join(char.lower() for char in text if char.isalnum())\n    return cleaned == cleaned[::-1]",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 3.711342642083764,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-016']",
+        "similar cases: ['code_sum_even']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    if value < low:\n        return low\n    elif value > high:\n        return high\n    else:\n        return value",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 4.141183499246836,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-016', 'K-case-017']",
+        "similar cases: ['code_sum_even', 'code_palindrome']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def count_vowels(text):\n    text = text.lower()\n    vowels = 'aeiou'\n    return sum(1 for char in text if char in vowels)",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 4.144983519800007,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function count_vowels(text) counting a, e, i, o, u case-insensitively.",
+      "retrieved_docs": [],
+      "task_id": "code_vowels",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-016', 'K-case-017', 'K-case-018']",
+        "similar cases: ['code_palindrome', 'code_clamp', 'code_sum_even']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def unique_preserve_order(items):\n    seen = set()\n    result = []\n    for item in items:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 5.280152871273458,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function unique_preserve_order(items) returning a list with duplicates removed while preserving first occurrence order.",
+      "retrieved_docs": [],
+      "task_id": "code_unique_preserve_order",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-016', 'K-case-017', 'K-case-018', 'K-case-019']",
+        "similar cases: ['code_clamp', 'code_vowels', 'code_palindrome']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def flatten_once(items):\n    result = []\n    for item in items:\n        if isinstance(item, list):\n            result.extend(item)\n        else:\n            result.append(item)\n    return result",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 4.982200322672725,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function flatten_once(items) that flattens one list nesting level.",
+      "retrieved_docs": [],
+      "task_id": "code_flatten_once",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-016', 'K-case-017', 'K-case-018', 'K-case-019', 'K-case-020']",
+        "similar cases: ['code_unique_preserve_order', 'code_palindrome', 'code_sum_even']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    }
+  ]
+}

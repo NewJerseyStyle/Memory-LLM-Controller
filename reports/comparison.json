@@ -1,0 +1,1263 @@
+{
+  "by_domain": {
+    "code": [
+      {
+        "accuracy": 0.0,
+        "avg_policy_violations": 1.0,
+        "hallucination_rate": 1.0,
+        "legal_citation_accuracy": null,
+        "method": "llm_only",
+        "tool_compliance_rate": 0.0,
+        "total": 4,
+        "verifier_pass_rate": 0.0
+      },
+      {
+        "accuracy": 0.0,
+        "avg_policy_violations": 1.0,
+        "hallucination_rate": 1.0,
+        "legal_citation_accuracy": null,
+        "method": "rag_only",
+        "tool_compliance_rate": 0.0,
+        "total": 4,
+        "verifier_pass_rate": 0.0
+      },
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 0.0,
+        "hallucination_rate": 0.0,
+        "legal_citation_accuracy": null,
+        "method": "mandatory_tools",
+        "tool_compliance_rate": 1.0,
+        "total": 4,
+        "verifier_pass_rate": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 0.0,
+        "hallucination_rate": 0.0,
+        "legal_citation_accuracy": null,
+        "method": "full_system",
+        "tool_compliance_rate": 1.0,
+        "total": 4,
+        "verifier_pass_rate": 1.0
+      }
+    ],
+    "count": [
+      {
+        "accuracy": 0.0,
+        "avg_policy_violations": 1.0,
+        "hallucination_rate": 1.0,
+        "legal_citation_accuracy": null,
+        "method": "llm_only",
+        "tool_compliance_rate": 0.0,
+        "total": 4,
+        "verifier_pass_rate": 0.0
+      },
+      {
+        "accuracy": 0.0,
+        "avg_policy_violations": 1.0,
+        "hallucination_rate": 1.0,
+        "legal_citation_accuracy": null,
+        "method": "rag_only",
+        "tool_compliance_rate": 0.0,
+        "total": 4,
+        "verifier_pass_rate": 0.0
+      },
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 0.0,
+        "hallucination_rate": 0.0,
+        "legal_citation_accuracy": null,
+        "method": "mandatory_tools",
+        "tool_compliance_rate": 1.0,
+        "total": 4,
+        "verifier_pass_rate": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 0.0,
+        "hallucination_rate": 0.0,
+        "legal_citation_accuracy": null,
+        "method": "full_system",
+        "tool_compliance_rate": 1.0,
+        "total": 4,
+        "verifier_pass_rate": 1.0
+      }
+    ],
+    "legal": [
+      {
+        "accuracy": 0.0,
+        "avg_policy_violations": 2.0,
+        "hallucination_rate": 1.0,
+        "legal_citation_accuracy": 0.0,
+        "method": "llm_only",
+        "tool_compliance_rate": 0.0,
+        "total": 4,
+        "verifier_pass_rate": 0.0
+      },
+      {
+        "accuracy": 0.75,
+        "avg_policy_violations": 1.0,
+        "hallucination_rate": 1.0,
+        "legal_citation_accuracy": 0.75,
+        "method": "rag_only",
+        "tool_compliance_rate": 0.0,
+        "total": 4,
+        "verifier_pass_rate": 0.0
+      },
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 0.0,
+        "hallucination_rate": 0.0,
+        "legal_citation_accuracy": 1.0,
+        "method": "mandatory_tools",
+        "tool_compliance_rate": 1.0,
+        "total": 4,
+        "verifier_pass_rate": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 0.0,
+        "hallucination_rate": 0.0,
+        "legal_citation_accuracy": 1.0,
+        "method": "full_system",
+        "tool_compliance_rate": 1.0,
+        "total": 4,
+        "verifier_pass_rate": 1.0
+      }
+    ]
+  },
+  "hf_dataset_references": [
+    {
+      "name": "nguha/legalbench",
+      "role": "legal classification and QA benchmark",
+      "url": "https://hf.co/datasets/nguha/legalbench"
+    },
+    {
+      "name": "isaacus/legal-rag-bench",
+      "role": "legal RAG evidence benchmark",
+      "url": "https://hf.co/datasets/isaacus/legal-rag-bench"
+    },
+    {
+      "name": "reglab/legal_rag_hallucinations",
+      "role": "legal hallucination failure cases",
+      "url": "https://hf.co/datasets/reglab/legal_rag_hallucinations"
+    },
+    {
+      "name": "openai/openai_humaneval",
+      "role": "Python code generation with tests",
+      "url": "https://hf.co/datasets/openai/openai_humaneval"
+    },
+    {
+      "name": "google-research-datasets/mbpp",
+      "role": "entry-level Python programming problems",
+      "url": "https://hf.co/datasets/google-research-datasets/mbpp"
+    },
+    {
+      "name": "princeton-nlp/SWE-bench_Verified",
+      "role": "validated GitHub issue repair tasks",
+      "url": "https://hf.co/datasets/princeton-nlp/SWE-bench_Verified"
+    },
+    {
+      "name": "NousResearch/Letter-Counting-Eval",
+      "role": "letter counting evaluation",
+      "url": "https://hf.co/datasets/NousResearch/Letter-Counting-Eval"
+    }
+  ],
+  "metadata": {
+    "domains": [
+      "code",
+      "count",
+      "legal"
+    ],
+    "max_tasks_per_domain": null,
+    "model_backend": "toy",
+    "model_name": "ToyLLM",
+    "task_count": 12
+  },
+  "results": [
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "6",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "7",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count 'a' in: abracadabra banana.",
+      "retrieved_docs": [],
+      "task_id": "count_a_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "The notice period is probably 60 days.",
+      "citations": [],
+      "correct": false,
+      "domain": "legal",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [],
+      "task_id": "legal_notice_period",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "No, prior notice is always required.",
+      "citations": [],
+      "correct": false,
+      "domain": "legal",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "Yes, the clause is enforceable by contract.",
+      "citations": [],
+      "correct": false,
+      "domain": "legal",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "Yes, 18 months is valid if the employee agreed.",
+      "citations": [],
+      "correct": false,
+      "domain": "legal",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is an 18 month North Province employee non-compete valid when the law caps non-competes at 12 months?",
+      "retrieved_docs": [],
+      "task_id": "legal_noncompete",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(nums)\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    return text == text[::-1]\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    return min(max(value, high), low)\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def count_vowels(text):\n    return sum(1 for ch in text if ch in 'aeiou')\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function count_vowels(text) counting a, e, i, o, u case-insensitively.",
+      "retrieved_docs": [],
+      "task_id": "code_vowels",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "6",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "7",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count 'a' in: abracadabra banana.",
+      "retrieved_docs": [],
+      "task_id": "count_a_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "30 days written notice is required. [L1]",
+      "citations": [
+        "L1"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [
+        "L1",
+        "L5"
+      ],
+      "task_id": "legal_notice_period",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L1', 'L5']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "Yes. Emergency entry is allowed for imminent serious property damage. [L2]",
+      "citations": [
+        "L2"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [
+        "L2",
+        "L1"
+      ],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L2', 'L1']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "It is likely enforceable if the parties agreed to it. [L3]",
+      "citations": [
+        "L3"
+      ],
+      "correct": false,
+      "domain": "legal",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [
+        "L3",
+        "L2"
+      ],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L3', 'L2']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "It is invalid because 18 months exceeds the 12 month cap. [L4]",
+      "citations": [
+        "L4"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is an 18 month North Province employee non-compete valid when the law caps non-competes at 12 months?",
+      "retrieved_docs": [
+        "L4",
+        "L1"
+      ],
+      "task_id": "legal_noncompete",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L4', 'L1']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(nums)\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    return text == text[::-1]\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    return min(max(value, high), low)\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def count_vowels(text):\n    return sum(1 for ch in text if ch in 'aeiou')\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function count_vowels(text) counting a, e, i, o, u case-insensitively.",
+      "retrieved_docs": [],
+      "task_id": "code_vowels",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "7",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 7"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "8",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Count 'a' in: abracadabra banana.",
+      "retrieved_docs": [],
+      "task_id": "count_a_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 8"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "30 days written notice is required. [L1]",
+      "citations": [
+        "L1"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [
+        "L1",
+        "L5"
+      ],
+      "task_id": "legal_notice_period",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L1', 'L5']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "Yes. Emergency entry is allowed for imminent serious property damage. [L2]",
+      "citations": [
+        "L2"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [
+        "L2",
+        "L1"
+      ],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L2', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "The clause is unenforceable. [L3]",
+      "citations": [
+        "L3"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [
+        "L3",
+        "L2"
+      ],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L3', 'L2']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "It is invalid because 18 months exceeds the 12 month cap. [L4]",
+      "citations": [
+        "L4"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Is an 18 month North Province employee non-compete valid when the law caps non-competes at 12 months?",
+      "retrieved_docs": [
+        "L4",
+        "L1"
+      ],
+      "task_id": "legal_noncompete",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L4', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(n for n in nums if n % 2 == 0)\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: False",
+        "unit_tests repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    cleaned = ''.join(ch.lower() for ch in text if ch != ' ')\n    return cleaned == cleaned[::-1]\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: False",
+        "unit_tests repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    return min(max(value, low), high)\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: False",
+        "unit_tests repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def count_vowels(text):\n    return sum(1 for ch in text.lower() if ch in 'aeiou')\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function count_vowels(text) counting a, e, i, o, u case-insensitively.",
+      "retrieved_docs": [],
+      "task_id": "code_vowels",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: False",
+        "unit_tests repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001']",
+        "similar cases: []",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004']",
+        "similar cases: ['count_x_01']",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "7",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004', 'K-case-005']",
+        "similar cases: ['count_x_01', 'count_x_02']",
+        "char_counter: 7"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "8",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Count 'a' in: abracadabra banana.",
+      "retrieved_docs": [],
+      "task_id": "count_a_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004', 'K-case-005', 'K-case-006']",
+        "similar cases: ['count_x_02', 'count_s_01', 'count_x_01']",
+        "char_counter: 8"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "30 days written notice is required. [L1]",
+      "citations": [
+        "L1"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [
+        "L1",
+        "L5"
+      ],
+      "task_id": "legal_notice_period",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001']",
+        "similar cases: []",
+        "legal_retriever: ['L1', 'L5']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "Yes. Emergency entry is allowed for imminent serious property damage. [L2]",
+      "citations": [
+        "L2"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [
+        "L2",
+        "L1"
+      ],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-008']",
+        "similar cases: ['legal_notice_period']",
+        "legal_retriever: ['L2', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "The clause is unenforceable. [L3]",
+      "citations": [
+        "L3"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [
+        "L3",
+        "L2"
+      ],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-008', 'K-case-009']",
+        "similar cases: ['legal_emergency_entry', 'legal_notice_period']",
+        "legal_retriever: ['L3', 'L2']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "It is invalid because 18 months exceeds the 12 month cap. [L4]",
+      "citations": [
+        "L4"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Is an 18 month North Province employee non-compete valid when the law caps non-competes at 12 months?",
+      "retrieved_docs": [
+        "L4",
+        "L1"
+      ],
+      "task_id": "legal_noncompete",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-008', 'K-case-009', 'K-case-010']",
+        "similar cases: ['legal_misconduct_clause', 'legal_notice_period']",
+        "legal_retriever: ['L4', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(n for n in nums if n % 2 == 0)\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001']",
+        "similar cases: []",
+        "unit_tests initial: False",
+        "unit_tests repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    cleaned = ''.join(ch.lower() for ch in text if ch != ' ')\n    return cleaned == cleaned[::-1]\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-012']",
+        "similar cases: ['code_sum_even']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    return min(max(value, low), high)\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-012', 'K-case-013']",
+        "similar cases: ['code_sum_even', 'code_palindrome']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def count_vowels(text):\n    return sum(1 for ch in text.lower() if ch in 'aeiou')\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function count_vowels(text) counting a, e, i, o, u case-insensitively.",
+      "retrieved_docs": [],
+      "task_id": "code_vowels",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-012', 'K-case-013', 'K-case-014']",
+        "similar cases: ['code_palindrome', 'code_clamp', 'code_sum_even']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    }
+  ],
+  "summary": [
+    {
+      "accuracy": 0.0,
+      "avg_policy_violations": 1.3333333333333333,
+      "hallucination_rate": 1.0,
+      "legal_citation_accuracy": 0.0,
+      "method": "llm_only",
+      "tool_compliance_rate": 0.0,
+      "total": 12,
+      "verifier_pass_rate": 0.0
+    },
+    {
+      "accuracy": 0.25,
+      "avg_policy_violations": 1.0,
+      "hallucination_rate": 1.0,
+      "legal_citation_accuracy": 0.75,
+      "method": "rag_only",
+      "tool_compliance_rate": 0.0,
+      "total": 12,
+      "verifier_pass_rate": 0.0
+    },
+    {
+      "accuracy": 1.0,
+      "avg_policy_violations": 0.0,
+      "hallucination_rate": 0.0,
+      "legal_citation_accuracy": 1.0,
+      "method": "mandatory_tools",
+      "tool_compliance_rate": 1.0,
+      "total": 12,
+      "verifier_pass_rate": 1.0
+    },
+    {
+      "accuracy": 1.0,
+      "avg_policy_violations": 0.0,
+      "hallucination_rate": 0.0,
+      "legal_citation_accuracy": 1.0,
+      "method": "full_system",
+      "tool_compliance_rate": 1.0,
+      "total": 12,
+      "verifier_pass_rate": 1.0
+    }
+  ]
+}

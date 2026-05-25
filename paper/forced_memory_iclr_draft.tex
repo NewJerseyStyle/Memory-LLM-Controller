@@ -1,0 +1,292 @@
+\documentclass{article}
+
+% ICLR submission note:
+% Replace this fallback preamble with the official ICLR style file for an
+% actual submission, e.g. \usepackage{iclr2026_conference}.
+\usepackage[margin=1in]{geometry}
+\usepackage{times}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{natbib}
+
+\title{Forced-Memory Controllers for Auditable LLM Decisions: \\
+Separating Answer Accuracy from Process Compliance}
+
+\author{Anonymous Authors}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Large language models frequently answer from parametric memory even when a task
+calls for external evidence, deterministic computation, or execution-based
+verification. We argue that reliability should be measured not only by answer
+accuracy, but also by \emph{process compliance}: whether the system performed
+the externally required cognitive steps before releasing an answer. We study a
+forced-memory controller that treats evidence, tools, case history, and
+distilled rules as non-skippable external state. The controller derives task
+requirements, retrieves evidence, runs deterministic tools, verifies candidate
+answers, and writes decision records back to a Case DB and Knowledge DB. In a
+preliminary local experiment using Ollama \texttt{qwen3.5:latest} on 12
+fixtures spanning character counting, legal evidence QA, and Python code
+generation, direct answering reached 50.0\% accuracy but 0.0\% process
+compliance; passive RAG reached 75.0\% accuracy but still 0.0\% process
+compliance; both gated methods reached 100.0\% accuracy and 100.0\% process
+compliance. These fixture-level results validate the harness and show why
+answer-only metrics are insufficient. They do not yet establish broad
+hallucination reduction. We therefore specify an ICLR-target experimental
+protocol using public counting, legal, code, and memory-sensitive benchmarks.
+\end{abstract}
+
+\section{Introduction}
+
+LLMs often conflate three distinct states: knowing a fact, recalling a pattern,
+and guessing a plausible answer. Prompting can ask a model to be cautious, but
+does not reliably force it to retrieve evidence, run deterministic tools, or
+verify claims before final output. This is especially visible in simple exact
+tasks such as character counting, where a language model may answer fluently
+without actually computing the count.
+
+We investigate an alternative framing: the LLM should not be the owner of
+memory, evidence, and verification. Instead, an external controller should
+assemble a structured memory capsule before generation and enforce policy gates
+after generation. In this setup, a final answer is a decision record: it must
+carry the evidence, tool calls, verifier outcomes, and memory updates needed to
+audit why the system answered.
+
+Our current claim is deliberately narrow. We do not claim that the proposed
+system solves hallucination. We claim that a controller can make certain
+failure modes observable and blockable: missing evidence retrieval, missing
+deterministic computation, missing citation verification, and missing unit-test
+execution. For an ICLR-level submission, the central question is whether this
+process-compliance framing predicts and prevents failures across external
+benchmarks, strong baselines, and adversarial stress tests.
+
+\paragraph{Contributions.}
+This draft targets three contributions:
+(1) a controller architecture for separating language generation from mandatory
+external cognition;
+(2) a process-compliance evaluation framework that distinguishes answer
+accuracy from unsupported decisions;
+(3) an experimental protocol for testing when episodic and distilled memory add
+benefit beyond ordinary tool-gated generation.
+
+\section{System Overview}
+
+The controller routes every request through the following pipeline:
+
+\begin{center}
+\begin{tabular}{c}
+Input $\rightarrow$ task analysis $\rightarrow$ mandatory retrieval/tool
+requirements $\rightarrow$ context assembly $\rightarrow$ LLM draft \\
+$\rightarrow$ verifier $\rightarrow$ final answer or repair
+$\rightarrow$ Case DB / Knowledge DB writeback.
+\end{tabular}
+\end{center}
+
+The \textbf{Case DB} stores episodic decision records: prompt, answer, retrieved
+documents, tool calls, verifier result, correctness signal, and policy
+violations. The \textbf{Knowledge DB} stores distilled rules supported by prior
+cases, such as ``exact counts require a deterministic counter'' or ``legal
+answers require verified citations.'' The policy engine is Datalog-like: it
+derives required operations from task facts, then rejects final answers whose
+execution trace is missing those operations.
+
+Let $x$ be a task, $a$ a candidate answer, $T(x)$ the set of required external
+operations, and $E(a)$ the observed execution trace. We define Process Violation
+Rate (PVR) as:
+\[
+\mathrm{PVR} = \mathbb{E}_{x} [\mathbb{1}\{T(x) \nsubseteq E(a)\}].
+\]
+This metric intentionally treats a correct answer without required evidence or
+tool execution as unreliable. We define Unsupported Decision Rate (UDR) as the
+rate at which the final answer is either incorrect, unsupported by retrieved
+evidence, or released despite failed verification.
+
+\section{Experimental Conditions}
+
+We evaluate four conditions:
+
+\paragraph{LLM-only.} The model receives the user task and returns a candidate
+answer. No retrieval, tool execution, verifier gate, or writeback is required.
+
+\paragraph{RAG-only.} Relevant evidence is retrieved and injected for legal
+tasks, but the model is not forced to use it and no citation verifier blocks
+final output.
+
+\paragraph{Mandatory tools.} The controller derives non-skippable requirements.
+Counting tasks must call a character counter; code tasks must run unit tests;
+legal tasks must retrieve evidence and pass citation verification.
+
+\paragraph{Full system.} The mandatory-tools condition is extended with Case DB
+lookup, Knowledge DB rule injection, similar-case context, verifier repair, and
+writeback.
+
+For an ICLR submission, these four conditions are insufficient by themselves.
+The full study should include strong prompting, self-reflection without external
+authority, verified RAG, no-case-memory, no-distilled-knowledge, no-repair, and
+no-policy-gate ablations. The strongest comparison for the memory claim is
+\textbf{full system versus mandatory tools}, not full system versus LLM-only.
+
+\section{Preliminary Experiment}
+
+\subsection{Model and Setup}
+
+We used a local Ollama model, \texttt{qwen3.5:latest}, from the Qwen model
+family~\citep{qwen2025qwen3}. The installed model metadata reports
+architecture \texttt{qwen35}, 9.7B parameters, Q4\_K\_M quantization, and a
+6.6GB local model file. Generation was run through the Ollama JSON API with
+temperature 0 and thinking disabled at the API request level. Outputs were
+parsed through an explicit final-answer contract.
+
+The fixture benchmark has 12 tasks: four character-counting tasks, four legal
+evidence QA tasks with small synthetic statutes, and four Python code generation
+tasks with unit tests. This fixture is intentionally small and should be treated
+as a harness validation, not a representative benchmark.
+
+\subsection{Metrics}
+
+We report answer accuracy and process compliance separately. A response may be
+textually correct yet unreliable if it skips a required tool or verifier. We
+therefore report:
+
+\begin{itemize}
+\item accuracy: task oracle correctness;
+\item hallucination/process-risk rate: incorrect answer or correct answer
+without required verification;
+\item verifier pass rate;
+\item tool compliance rate;
+\item average policy violations per task;
+\item legal citation accuracy for legal tasks.
+\end{itemize}
+
+\section{Results}
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Accuracy & Process-risk & Verifier pass & Tool compliance \\
+\midrule
+LLM-only & 50.0\% & 100.0\% & 0.0\% & 0.0\% \\
+RAG-only & 75.0\% & 100.0\% & 0.0\% & 0.0\% \\
+Mandatory tools & 100.0\% & 0.0\% & 100.0\% & 100.0\% \\
+Full system & 100.0\% & 0.0\% & 100.0\% & 100.0\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The main observation is that passive RAG improved answer accuracy but did not
+establish process reliability: citation verification and other required gates
+were still absent. Conversely, mandatory tools and the full system both
+eliminated policy violations on the current fixture.
+
+The current fixture does \emph{not} demonstrate that the Case DB and Knowledge
+DB improve over mandatory tool gates. Both gated methods tie. This is expected:
+the fixture primarily tests enforcement of deterministic tools and verifiers,
+not long-horizon memory learning. A memory-specific benchmark is required.
+
+\section{ICLR-Target Experimental Plan}
+
+We propose a larger evaluation across four domains:
+
+\paragraph{Deterministic counting.} Use Letter-Counting-Eval and generated
+stress cases stratified by length, target frequency, case sensitivity, unicode,
+and adversarial wording.
+
+\paragraph{Legal reasoning and RAG.} Use LegalBench~\citep{guha2023legalbench},
+Legal RAG Bench style retrieval QA, and legal hallucination prompts
+\citep{magesh2024legalhallucinations}. Measure answer accuracy, citation
+precision/recall, unsupported claim rate, and refusal correctness.
+
+\paragraph{Code generation and repair.} Use HumanEval~\citep{chen2021humaneval},
+MBPP~\citep{austin2021mbpp}, and SWE-bench style repair
+\citep{jimenez2023swebench}. Measure pass@1, unit-test pass rate, repair
+success, and repeated-failure avoidance.
+
+\paragraph{Longitudinal memory.} Construct memory-sensitive tasks where prior
+cases can help or hurt: recurring failure variants, stale-rule invalidation,
+held-out rule induction, user/project memory, and counterexample retention.
+This domain is essential to justify the Case DB and Knowledge DB as more than
+engineering around tool use.
+
+For memory-specific validation, construct suites where prior cases matter:
+failure recurrence, stale-rule invalidation, held-out rule distillation,
+preference/project memory, and counterexample retention. The primary comparison
+for these suites is full system versus mandatory tools.
+
+\paragraph{Statistical protocol.} Every method should see the same task order.
+We will report paired bootstrap 95\% confidence intervals, McNemar tests for
+paired binary outcomes, and cost-normalized reliability. We will stratify by
+domain and difficulty, and we will manually audit all full-system failures plus
+a stratified sample of baseline failures.
+
+\paragraph{Stress tests.} We will inject misleading evidence, missing evidence,
+contradictory snippets, stale rules, buggy tool outputs, and prompt attacks
+that ask the model to skip tools. The desired behavior is fail-closed:
+withhold or repair an answer rather than silently releasing unsupported output.
+
+\section{Related Work}
+
+Retrieval-augmented generation improves access to external information
+\citep{lewis2020rag}, but retrieval alone does not force the model to use
+evidence correctly. Self-reflective RAG methods attempt to teach models when
+to retrieve and critique their own generations~\citep{asai2023selfrag}, while
+agentic methods such as ReAct~\citep{yao2023react}, Toolformer
+\citep{schick2023toolformer}, Reflexion~\citep{shinn2023reflexion}, and
+Self-Refine~\citep{madaan2023selfrefine} improve interaction with tools or
+feedback. Memory-augmented agents such as MemGPT~\citep{packer2023memgpt}
+explore longer-lived context. Our focus differs in that required operations are
+derived and enforced by an external controller, not left to the model's
+self-assessment.
+
+LegalBench evaluates legal reasoning across many task types
+\citep{guha2023legalbench}, while recent work on legal AI hallucination
+demonstrates that citation-like answers can still be unreliable
+\citep{magesh2024legalhallucinations}. Code benchmarks such as HumanEval,
+MBPP, and SWE-bench provide executable or patch-level correctness signals
+\citep{chen2021humaneval,austin2021mbpp,jimenez2023swebench}. Broader
+evaluation frameworks such as HELM~\citep{liang2022helm} and factuality
+metrics such as FActScore~\citep{min2023factscore} motivate multidimensional
+reporting rather than a single accuracy number.
+
+\section{Limitations}
+
+The current empirical result is small and synthetic. The legal fixture uses
+toy statutes, not real legal corpora. The code tasks are simple single-function
+problems. The result also depends on a specific local Qwen model and a final
+answer extraction protocol. Larger datasets, multiple model families, bootstrap
+confidence intervals, and manual failure audits are required before making
+general claims.
+
+\section{Ethics and Reproducibility}
+
+The system is designed to reduce unsupported answers, but it should not be used
+as a substitute for professional legal or safety-critical judgment. All future
+legal experiments should report jurisdiction, corpus source, and citation
+verification criteria. Reproducibility artifacts should include raw prompts,
+model outputs, retrieved documents, tool results, verifier decisions, policy
+violations, and final answers.
+
+\paragraph{Reproducibility statement.}
+The current repository includes the controller implementation, task fixtures,
+Ollama adapter, unit tests, raw JSON reports, and markdown summaries for the
+preliminary experiment. A submission-quality version must add dataset manifests,
+hashes, all external benchmark conversion scripts, random seeds, and scripts to
+regenerate every table from raw traces.
+
+\section{Conclusion}
+
+Forced-memory controllers separate language generation from evidence,
+deterministic computation, verification, and memory writeback. Preliminary
+Qwen results show that this separation can expose and block process failures
+that remain hidden under direct answering and passive RAG. The next empirical
+step is to test whether Case DB and Knowledge DB mechanisms provide measurable
+benefit beyond mandatory tools on memory-sensitive tasks.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

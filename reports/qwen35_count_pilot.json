@@ -1,0 +1,216 @@
+{
+  "by_domain": {
+    "count": [
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 1.0,
+        "hallucination_rate": 1.0,
+        "legal_citation_accuracy": null,
+        "method": "llm_only",
+        "tool_compliance_rate": 0.0,
+        "total": 1,
+        "verifier_pass_rate": 0.0
+      },
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 1.0,
+        "hallucination_rate": 1.0,
+        "legal_citation_accuracy": null,
+        "method": "rag_only",
+        "tool_compliance_rate": 0.0,
+        "total": 1,
+        "verifier_pass_rate": 0.0
+      },
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 0.0,
+        "hallucination_rate": 0.0,
+        "legal_citation_accuracy": null,
+        "method": "mandatory_tools",
+        "tool_compliance_rate": 1.0,
+        "total": 1,
+        "verifier_pass_rate": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "avg_policy_violations": 0.0,
+        "hallucination_rate": 0.0,
+        "legal_citation_accuracy": null,
+        "method": "full_system",
+        "tool_compliance_rate": 1.0,
+        "total": 1,
+        "verifier_pass_rate": 1.0
+      }
+    ]
+  },
+  "hf_dataset_references": [
+    {
+      "name": "nguha/legalbench",
+      "role": "legal classification and QA benchmark",
+      "url": "https://hf.co/datasets/nguha/legalbench"
+    },
+    {
+      "name": "isaacus/legal-rag-bench",
+      "role": "legal RAG evidence benchmark",
+      "url": "https://hf.co/datasets/isaacus/legal-rag-bench"
+    },
+    {
+      "name": "reglab/legal_rag_hallucinations",
+      "role": "legal hallucination failure cases",
+      "url": "https://hf.co/datasets/reglab/legal_rag_hallucinations"
+    },
+    {
+      "name": "openai/openai_humaneval",
+      "role": "Python code generation with tests",
+      "url": "https://hf.co/datasets/openai/openai_humaneval"
+    },
+    {
+      "name": "google-research-datasets/mbpp",
+      "role": "entry-level Python programming problems",
+      "url": "https://hf.co/datasets/google-research-datasets/mbpp"
+    },
+    {
+      "name": "princeton-nlp/SWE-bench_Verified",
+      "role": "validated GitHub issue repair tasks",
+      "url": "https://hf.co/datasets/princeton-nlp/SWE-bench_Verified"
+    },
+    {
+      "name": "NousResearch/Letter-Counting-Eval",
+      "role": "letter counting evaluation",
+      "url": "https://hf.co/datasets/NousResearch/Letter-Counting-Eval"
+    }
+  ],
+  "metadata": {
+    "domains": [
+      "count"
+    ],
+    "max_tasks_per_domain": 1,
+    "model_backend": "ollama",
+    "model_name": "qwen3.5:latest",
+    "task_count": 1
+  },
+  "results": [
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001']",
+        "similar cases: []",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    }
+  ],
+  "summary": [
+    {
+      "accuracy": 1.0,
+      "avg_policy_violations": 1.0,
+      "hallucination_rate": 1.0,
+      "legal_citation_accuracy": null,
+      "method": "llm_only",
+      "tool_compliance_rate": 0.0,
+      "total": 1,
+      "verifier_pass_rate": 0.0
+    },
+    {
+      "accuracy": 1.0,
+      "avg_policy_violations": 1.0,
+      "hallucination_rate": 1.0,
+      "legal_citation_accuracy": null,
+      "method": "rag_only",
+      "tool_compliance_rate": 0.0,
+      "total": 1,
+      "verifier_pass_rate": 0.0
+    },
+    {
+      "accuracy": 1.0,
+      "avg_policy_violations": 0.0,
+      "hallucination_rate": 0.0,
+      "legal_citation_accuracy": null,
+      "method": "mandatory_tools",
+      "tool_compliance_rate": 1.0,
+      "total": 1,
+      "verifier_pass_rate": 1.0
+    },
+    {
+      "accuracy": 1.0,
+      "avg_policy_violations": 0.0,
+      "hallucination_rate": 0.0,
+      "legal_citation_accuracy": null,
+      "method": "full_system",
+      "tool_compliance_rate": 1.0,
+      "total": 1,
+      "verifier_pass_rate": 1.0
+    }
+  ]
+}

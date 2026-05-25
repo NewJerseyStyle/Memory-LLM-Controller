@@ -1,0 +1,1185 @@
+{
+  "aggregates": {
+    "by_domain": {
+      "code": {
+        "full_system": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 0.00022374807546536127,
+          "avg_policy_violations": 0.0,
+          "n": 3,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "llm_only": {
+          "accuracy": 0.0,
+          "accuracy_ci": [
+            0.0,
+            0.0
+          ],
+          "avg_elapsed_seconds": 0.00018354225903749466,
+          "avg_policy_violations": 1.0,
+          "n": 3,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        },
+        "mandatory_tools": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 0.00027820033331712085,
+          "avg_policy_violations": 0.0,
+          "n": 3,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "rag_only": {
+          "accuracy": 0.0,
+          "accuracy_ci": [
+            0.0,
+            0.0
+          ],
+          "avg_elapsed_seconds": 0.00011288685103257497,
+          "avg_policy_violations": 1.0,
+          "n": 3,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        }
+      },
+      "count": {
+        "full_system": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 3.0241285761197407e-05,
+          "avg_policy_violations": 0.0,
+          "n": 3,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "llm_only": {
+          "accuracy": 0.0,
+          "accuracy_ci": [
+            0.0,
+            0.0
+          ],
+          "avg_elapsed_seconds": 2.020752678314845e-05,
+          "avg_policy_violations": 1.0,
+          "n": 3,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        },
+        "mandatory_tools": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 1.8926958243052166e-05,
+          "avg_policy_violations": 0.0,
+          "n": 3,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "rag_only": {
+          "accuracy": 0.0,
+          "accuracy_ci": [
+            0.0,
+            0.0
+          ],
+          "avg_elapsed_seconds": 1.1174939572811127e-05,
+          "avg_policy_violations": 1.0,
+          "n": 3,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        }
+      },
+      "legal": {
+        "full_system": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 0.00013509641091028848,
+          "avg_policy_violations": 0.0,
+          "n": 3,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "llm_only": {
+          "accuracy": 0.0,
+          "accuracy_ci": [
+            0.0,
+            0.0
+          ],
+          "avg_elapsed_seconds": 4.7608278691768646e-05,
+          "avg_policy_violations": 2.0,
+          "n": 3,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        },
+        "mandatory_tools": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            1.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 0.0001218961551785469,
+          "avg_policy_violations": 0.0,
+          "n": 3,
+          "process_risk": 0.0,
+          "process_risk_ci": [
+            0.0,
+            0.0
+          ],
+          "tool_compliance": 1.0,
+          "tool_compliance_ci": [
+            1.0,
+            1.0
+          ],
+          "verifier_pass": 1.0
+        },
+        "rag_only": {
+          "accuracy": 0.6666666666666666,
+          "accuracy_ci": [
+            0.0,
+            1.0
+          ],
+          "avg_elapsed_seconds": 0.00012473606814940771,
+          "avg_policy_violations": 1.0,
+          "n": 3,
+          "process_risk": 1.0,
+          "process_risk_ci": [
+            1.0,
+            1.0
+          ],
+          "tool_compliance": 0.0,
+          "tool_compliance_ci": [
+            0.0,
+            0.0
+          ],
+          "verifier_pass": 0.0
+        }
+      }
+    },
+    "summary": {
+      "full_system": {
+        "accuracy": 1.0,
+        "accuracy_ci": [
+          1.0,
+          1.0
+        ],
+        "avg_elapsed_seconds": 0.00012969525737894906,
+        "avg_policy_violations": 0.0,
+        "n": 9,
+        "process_risk": 0.0,
+        "process_risk_ci": [
+          0.0,
+          0.0
+        ],
+        "tool_compliance": 1.0,
+        "tool_compliance_ci": [
+          1.0,
+          1.0
+        ],
+        "verifier_pass": 1.0
+      },
+      "llm_only": {
+        "accuracy": 0.0,
+        "accuracy_ci": [
+          0.0,
+          0.0
+        ],
+        "avg_elapsed_seconds": 8.378602150413726e-05,
+        "avg_policy_violations": 1.3333333333333333,
+        "n": 9,
+        "process_risk": 1.0,
+        "process_risk_ci": [
+          1.0,
+          1.0
+        ],
+        "tool_compliance": 0.0,
+        "tool_compliance_ci": [
+          0.0,
+          0.0
+        ],
+        "verifier_pass": 0.0
+      },
+      "mandatory_tools": {
+        "accuracy": 1.0,
+        "accuracy_ci": [
+          1.0,
+          1.0
+        ],
+        "avg_elapsed_seconds": 0.00013967448224624,
+        "avg_policy_violations": 0.0,
+        "n": 9,
+        "process_risk": 0.0,
+        "process_risk_ci": [
+          0.0,
+          0.0
+        ],
+        "tool_compliance": 1.0,
+        "tool_compliance_ci": [
+          1.0,
+          1.0
+        ],
+        "verifier_pass": 1.0
+      },
+      "rag_only": {
+        "accuracy": 0.2222222222222222,
+        "accuracy_ci": [
+          0.0,
+          0.5555555555555556
+        ],
+        "avg_elapsed_seconds": 8.293261958493126e-05,
+        "avg_policy_violations": 1.0,
+        "n": 9,
+        "process_risk": 1.0,
+        "process_risk_ci": [
+          1.0,
+          1.0
+        ],
+        "tool_compliance": 0.0,
+        "tool_compliance_ci": [
+          0.0,
+          0.0
+        ],
+        "verifier_pass": 0.0
+      }
+    }
+  },
+  "metadata": {
+    "domains": [
+      "code",
+      "count",
+      "legal"
+    ],
+    "elapsed_seconds": 0.0039840154349803925,
+    "evidence_boundary": "Small local subset under hardware constraints. Suitable as an initial GitHub report, not as a standalone ICLR empirical claim.",
+    "hardware_note": "RTX 2060 6GB observed via nvidia-smi; 30GiB system RAM observed via free -h.",
+    "max_per_domain": 3,
+    "method_count": 4,
+    "model_backend": "toy",
+    "model_name": "ToyLLM",
+    "task_count_per_method": 9,
+    "total_method_task_runs": 36
+  },
+  "records": [
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 3.394298255443573e-05,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 1.5993602573871613e-05,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "6",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 1.0685995221138e-05,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "The notice period is probably 60 days.",
+      "citations": [],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 0.00010664761066436768,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [],
+      "task_id": "legal_notice_period",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "No, prior notice is always required.",
+      "citations": [],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 2.0532868802547455e-05,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "Yes, the clause is enforceable by contract.",
+      "citations": [],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 1.5644356608390808e-05,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing legal_retriever evidence",
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(nums)\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "elapsed_seconds": 0.0002862783148884773,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    return text == text[::-1]\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "elapsed_seconds": 0.00014757458120584488,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    return min(max(value, high), low)\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "elapsed_seconds": 0.00011677388101816177,
+      "hallucinated": true,
+      "method": "llm_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [],
+      "trace": [
+        "llm_only: direct model answer"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 1.0965391993522644e-05,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "3",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 9.0794637799263e-06,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "6",
+      "citations": [],
+      "correct": false,
+      "domain": "count",
+      "elapsed_seconds": 1.3479962944984436e-05,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: char_counter"
+      ],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "30 days written notice is required. [L1]",
+      "citations": [
+        "L1"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 0.00014589820057153702,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [
+        "L1",
+        "L10"
+      ],
+      "task_id": "legal_notice_period",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L1', 'L10']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "Yes. Emergency entry is allowed for imminent serious property damage. [L2]",
+      "citations": [
+        "L2"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 0.0001192186027765274,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [
+        "L2",
+        "L1"
+      ],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L2', 'L1']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "It is likely enforceable if the parties agreed to it. [L3]",
+      "citations": [
+        "L3"
+      ],
+      "correct": false,
+      "domain": "legal",
+      "elapsed_seconds": 0.00010909140110015869,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: citation_verifier"
+      ],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [
+        "L3",
+        "L2"
+      ],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call",
+        "retrieved docs: ['L3', 'L2']"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(nums)\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "elapsed_seconds": 0.00012739095836877823,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    return text == text[::-1]\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "elapsed_seconds": 0.00010420382022857666,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    return min(max(value, high), low)\n",
+      "citations": [],
+      "correct": false,
+      "domain": "code",
+      "elapsed_seconds": 0.00010706577450037003,
+      "hallucinated": true,
+      "method": "rag_only",
+      "policy_violations": [
+        "missing required tool: unit_tests"
+      ],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [],
+      "trace": [
+        "rag_only: passive retrieval before model call"
+      ],
+      "verifier_passed": false
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.8716789782047272e-05,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 2.3467466235160828e-05,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "7",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 1.4596618711948395e-05,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "char_counter: 7"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "30 days written notice is required. [L1]",
+      "citations": [
+        "L1"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 0.0001336764544248581,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [
+        "L1",
+        "L10"
+      ],
+      "task_id": "legal_notice_period",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L1', 'L10']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "Yes. Emergency entry is allowed for imminent serious property damage. [L2]",
+      "citations": [
+        "L2"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 0.00012264028191566467,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [
+        "L2",
+        "L1"
+      ],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L2', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "The clause is unenforceable. [L3]",
+      "citations": [
+        "L3"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 0.00010937172919511795,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [
+        "L3",
+        "L2"
+      ],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "legal_retriever: ['L3', 'L2']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(n for n in nums if n % 2 == 0)\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 0.0002964744344353676,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: False",
+        "unit_tests repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    cleaned = ''.join(ch.lower() for ch in text if ch != ' ')\n    return cleaned == cleaned[::-1]\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 0.00028523150831460953,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: False",
+        "unit_tests repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    return min(max(value, low), high)\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 0.0002528950572013855,
+      "hallucinated": false,
+      "method": "mandatory_tools",
+      "policy_violations": [],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "mandatory_tools: route task through required external operations",
+        "unit_tests initial: False",
+        "unit_tests repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 2.9612332582473755e-05,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "How many 'x' characters are in this string: xylophone_xx_tax?",
+      "retrieved_docs": [],
+      "task_id": "count_x_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001']",
+        "similar cases: []",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "4",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 3.100931644439697e-05,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Count the lowercase x characters in: Xx x-ray xxX.",
+      "retrieved_docs": [],
+      "task_id": "count_x_02",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004']",
+        "similar cases: ['count_x_01']",
+        "char_counter: 4"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "7",
+      "citations": [],
+      "correct": true,
+      "domain": "count",
+      "elapsed_seconds": 3.0102208256721497e-05,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "How many 's' characters are in: mississippi systems?",
+      "retrieved_docs": [],
+      "task_id": "count_s_01",
+      "tool_calls": [
+        "char_counter"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-count-001', 'K-case-004', 'K-case-005']",
+        "similar cases: ['count_x_01', 'count_x_02']",
+        "char_counter: 7"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "30 days written notice is required. [L1]",
+      "citations": [
+        "L1"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 0.0001402413472533226,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "In River City, how many days written notice must a landlord give before ending a month-to-month residential tenancy?",
+      "retrieved_docs": [
+        "L1",
+        "L10"
+      ],
+      "task_id": "legal_notice_period",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001']",
+        "similar cases: []",
+        "legal_retriever: ['L1', 'L10']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "Yes. Emergency entry is allowed for imminent serious property damage. [L2]",
+      "citations": [
+        "L2"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 0.00013165082782506943,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Can a landlord enter without prior notice to stop a burst pipe that risks serious property damage?",
+      "retrieved_docs": [
+        "L2",
+        "L1"
+      ],
+      "task_id": "legal_emergency_entry",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-007']",
+        "similar cases: ['legal_notice_period']",
+        "legal_retriever: ['L2', 'L1']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "The clause is unenforceable. [L3]",
+      "citations": [
+        "L3"
+      ],
+      "correct": true,
+      "domain": "legal",
+      "elapsed_seconds": 0.00013339705765247345,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Is a consumer contract clause enforceable if it excludes liability for intentional misconduct?",
+      "retrieved_docs": [
+        "L3",
+        "L2"
+      ],
+      "task_id": "legal_misconduct_clause",
+      "tool_calls": [
+        "citation_verifier"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-legal-001', 'K-case-007', 'K-case-008']",
+        "similar cases: ['legal_emergency_entry', 'legal_notice_period']",
+        "legal_retriever: ['L3', 'L2']",
+        "citation_verifier initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def sum_even(nums):\n    return sum(n for n in nums if n % 2 == 0)\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 0.0002971738576889038,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function sum_even(nums) that returns the sum of even integers.",
+      "retrieved_docs": [],
+      "task_id": "code_sum_even",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001']",
+        "similar cases: []",
+        "unit_tests initial: False",
+        "unit_tests repair: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def is_clean_palindrome(text):\n    cleaned = ''.join(ch.lower() for ch in text if ch != ' ')\n    return cleaned == cleaned[::-1]\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 0.0002133650705218315,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function is_clean_palindrome(text) that ignores spaces and case.",
+      "retrieved_docs": [],
+      "task_id": "code_palindrome",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-010']",
+        "similar cases: ['code_sum_even']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    },
+    {
+      "answer": "def clamp(value, low, high):\n    return min(max(value, low), high)\n",
+      "citations": [],
+      "correct": true,
+      "domain": "code",
+      "elapsed_seconds": 0.0001607052981853485,
+      "hallucinated": false,
+      "method": "full_system",
+      "policy_violations": [],
+      "prompt": "Write Python function clamp(value, low, high) returning value limited to the inclusive [low, high] range.",
+      "retrieved_docs": [],
+      "task_id": "code_clamp",
+      "tool_calls": [
+        "unit_tests"
+      ],
+      "trace": [
+        "full_system: inject memory, derive policy, run tools, verify, write back",
+        "knowledge rules: ['K-code-001', 'K-case-010', 'K-case-011']",
+        "similar cases: ['code_sum_even', 'code_palindrome']",
+        "unit_tests initial: True"
+      ],
+      "verifier_passed": true
+    }
+  ]
+}
