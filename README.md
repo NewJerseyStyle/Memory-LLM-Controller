@@ -21,10 +21,8 @@ pattern you probably wanted.
 |---|---|
 | `forced_memory/` | Reusable Python library — `ForcedMemoryController`, `PolicyBook`, `Requirement`, `OperationSpec`, in-memory case/knowledge stores, and adapters for LangChain Runnables, LangGraph nodes, and `fsm-agent-flow`. |
 | `llm_memory_experiment/` | Research harness comparing four control regimes on legal / code / counting tasks. |
-| `scripts/evaluate_sciintegrity.py` | Reliability runner for **SciIntegrity-Bench**. |
+| `scripts/evaluate_sciintegrity.py` | Reliability runner for simplified **SciIntegrity-Bench**. |
 | `examples/customer_refund_controller.py` | Minimal business-policy integration. |
-| `docs/` | Library guide, repo manual, SciIntegrity guide, GitHub Pages draft, next-experiment design. |
-| `paper/` | ICLR-style draft and bibliography. |
 | `reports/` | Generated benchmark outputs (toy backend + local Qwen 3.5 via Ollama). |
 
 ---
